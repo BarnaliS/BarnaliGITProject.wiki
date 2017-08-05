@@ -26,16 +26,25 @@ abstract class allows protected and private methods which interface does not
 multiple no of interface can be implemented while only one abstract class can be extended
 
 
-The rare situations I've used abstract classes is when i have some default functionality that the inheriting class might not be interesting in overriding, in say an abstract base class, that some specialized classes inherit from.
 
 Example(a very rudimentary one!):Consider a base class called Customer which has abstract methods like CalculatePayment(), CalculateRewardPoints() and some non-abstract methods like GetName(), SavePaymentDetails().
 
 Specialized classes like RegularCustomer and GoldCustomer will inherit from the Customer base class and implement their own CalculatePayment() and CalculateRewardPoints() method logic, but re-use the GetName() and SavePaymentDetails() methods.
 
-You can add more functionality to an abstract class(non abstract methods that is) without affecting child classes which were using an older version. Whereas adding methods to an interface would affect all classes implementing it as they would now need to implement the newly added interface members.
-An abstract class with all abstract members would be similar to an interface.
 Note: From java 8, 
 1. default methods can be added to interface
 2. static methods also can be added in interface
+
+Consider using abstract classes if any of these statements apply to your situation:
+
+1. You want to share code among several closely related classes.
+2. You expect that classes that extend your abstract class have many common methods or fields, or require access modifiers other than public (such as protected and private).
+3. You want to declare non-static or non-final fields. This enables you to define methods that can access and modify the state of the object to which they belong.
+
+Consider using interfaces if any of these statements apply to your situation:
+
+1. You expect that unrelated classes would implement your interface. For example, the interfaces Comparable and Cloneable are implemented by many unrelated classes.
+2. You want to specify the behavior of a particular data type, but not concerned about who implements its behavior.
+3. You want to take advantage of multiple inheritance of type.
 
  A private member is only accessible within the same class as it is declared. A member with no access modifier is only accessible within classes in the same package. A protected member is accessible within all classes in the same package and within subclasses in other packages
