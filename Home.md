@@ -19,6 +19,13 @@ An interface basically defines a contract, that any implementing class must adhe
 
 On the other hand, an abstract class can contain code, and there might be some methods marked as abstract which an inheriting class must implement.
 
+From java 8 onwards interface can contain default and static methods 
+difference between abstract and interface from java 8:
+
+abstract class allows protected and private methods which interface does not
+multiple no of interface can be implemented while only one abstract class can be extended
+
+
 The rare situations I've used abstract classes is when i have some default functionality that the inheriting class might not be interesting in overriding, in say an abstract base class, that some specialized classes inherit from.
 
 Example(a very rudimentary one!):Consider a base class called Customer which has abstract methods like CalculatePayment(), CalculateRewardPoints() and some non-abstract methods like GetName(), SavePaymentDetails().
