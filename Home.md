@@ -26,7 +26,9 @@ Example(a very rudimentary one!):Consider a base class called Customer which has
 Specialized classes like RegularCustomer and GoldCustomer will inherit from the Customer base class and implement their own CalculatePayment() and CalculateRewardPoints() method logic, but re-use the GetName() and SavePaymentDetails() methods.
 
 You can add more functionality to an abstract class(non abstract methods that is) without affecting child classes which were using an older version. Whereas adding methods to an interface would affect all classes implementing it as they would now need to implement the newly added interface members.
-
 An abstract class with all abstract members would be similar to an interface.
+Note: From java 8, 
+1. default methods can be added to interface
+2. static methods also can be added in interface
 
  A private member is only accessible within the same class as it is declared. A member with no access modifier is only accessible within classes in the same package. A protected member is accessible within all classes in the same package and within subclasses in other packages
