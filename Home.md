@@ -15,5 +15,18 @@ abstract: what an object is
 interface: what an object can do
 When we talk about abstract classes we are defining characteristics of an object type; specifying what an object is.
 When we talk about an interface and define capabilities that we promise to provide, we are talking about establishing a contract about what the object can do.
+An interface basically defines a contract, that any implementing class must adhere to(implement the interface members). It does not contain any code.
+
+On the other hand, an abstract class can contain code, and there might be some methods marked as abstract which an inheriting class must implement.
+
+The rare situations I've used abstract classes is when i have some default functionality that the inheriting class might not be interesting in overriding, in say an abstract base class, that some specialized classes inherit from.
+
+Example(a very rudimentary one!):Consider a base class called Customer which has abstract methods like CalculatePayment(), CalculateRewardPoints() and some non-abstract methods like GetName(), SavePaymentDetails().
+
+Specialized classes like RegularCustomer and GoldCustomer will inherit from the Customer base class and implement their own CalculatePayment() and CalculateRewardPoints() method logic, but re-use the GetName() and SavePaymentDetails() methods.
+
+You can add more functionality to an abstract class(non abstract methods that is) without affecting child classes which were using an older version. Whereas adding methods to an interface would affect all classes implementing it as they would now need to implement the newly added interface members.
+
+An abstract class with all abstract members would be similar to an interface.
 
  A private member is only accessible within the same class as it is declared. A member with no access modifier is only accessible within classes in the same package. A protected member is accessible within all classes in the same package and within subclasses in other packages
