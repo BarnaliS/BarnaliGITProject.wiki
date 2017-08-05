@@ -10,4 +10,10 @@ why: because the class is too abstract(abstract: only an idea, virtually exists,
 both ball and Tire can bounce. But both dont share any inheritance relationship. Ball is toy and Tire is java.lang.Object.
 But both are things that can bounce. 
 
+What is abstract and interface:
+abstract: what an object is
+interface: what an object can do
+When we talk about abstract classes we are defining characteristics of an object type; specifying what an object is.
+When we talk about an interface and define capabilities that we promise to provide, we are talking about establishing a contract about what the object can do.
+
  A private member is only accessible within the same class as it is declared. A member with no access modifier is only accessible within classes in the same package. A protected member is accessible within all classes in the same package and within subclasses in other packages
