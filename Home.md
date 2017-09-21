@@ -48,3 +48,11 @@ Consider using interfaces if any of these statements apply to your situation:
 3. You want to take advantage of multiple inheritance of type.
 
  A private member is only accessible within the same class as it is declared. A member with no access modifier is only accessible within classes in the same package. A protected member is accessible within all classes in the same package and within subclasses in other packages
+
+Multithreading:
+Multitasking: Executing multiple tasks simultaniously
+two type:
+1. Process based multitasking: executing multiple tasks simultaneously where each task is a separate independent program(process). This is OS level.eg: while typing a java program in editor, we can listen audio songs from same system, ownlaod file form net at same time. All these tasks will be executed simultaneously and independent of each other. Hence it is process based multitasking. Its best suitable at OS level
+2. Multi-threading: 
+Executing multiple tasks simultaneously where each task is separate independent part of same program. Each independent part of the program is called thread.It is program level multitasking
+multi tasking is to improve response time of system, to reduce system idle time. performance of system
