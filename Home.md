@@ -54,5 +54,5 @@ Multitasking: Executing multiple tasks simultaniously
 two type:
 1. Process based multitasking: executing multiple tasks simultaneously where each task is a separate independent program(process). This is OS level.eg: while typing a java program in editor, we can listen audio songs from same system, ownlaod file form net at same time. All these tasks will be executed simultaneously and independent of each other. Hence it is process based multitasking. Its best suitable at OS level
 2. Multi-threading: 
-Executing multiple tasks simultaneously where each task is separate independent part of same program. Each independent part of the program is called thread.It is program level multitasking
+Executing multiple tasks simultaneously where each task is separate independent part of same program. Each independent part of the program is called thread.It is program level multitasking. Important areas of multithreaidng are: to develop multimedia graphic, to develop animations, to develop video games. Every web or application server maintains separate threads to take care of separate requests. tom cat server maintains 60 threads by default to maintain requests. So to develop web and application servers multithreading is used.
 multi tasking is to improve response time of system, to reduce system idle time. performance of system
