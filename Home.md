@@ -60,4 +60,7 @@ What is thread: separate flow of execution
 Ways to define thread:
 1. extending Thread class
 2. Implementing Runnable interface
-Thread Scheduler: It is part of JVM. It schedules thread execution. ie. thread scheduler folows some algorithm to define the order of execution of threads. And this algothorithm varies JVM to JVM. 
+Thread Scheduler: It is part of JVM. It schedules thread execution. ie. thread scheduler follows some algorithm to define the order of execution of threads. And this algorithm varies JVM to JVM. So its not possible to say thread execution order and exact output. But we can provide several possible o/u
+Diff b/w star() and run() method://impt:
+t.start() will create a separate thread of execution which will do the job.
+t.run() will be considered as just a normal call by main thread, a separate thread of execution wo't be created. 
