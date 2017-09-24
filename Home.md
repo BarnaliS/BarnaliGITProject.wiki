@@ -62,12 +62,18 @@ Ways to define thread:
 2. Implementing Runnable interface
 Thread Scheduler: It is part of JVM. It schedules thread execution. ie. thread scheduler follows some algorithm to define the order of execution of threads. And this algorithm varies JVM to JVM. So its not possible to say thread execution order and exact output. But we can provide several possible o/u
 Diff b/w star() and run() method://impt:
-t.start() will create a separate thread of execution which will do the job.
-t.run() will be considered as just a normal call by main thread, a separate thread of execution wo't be created.
-Therad.start() method is responsible for starting my thread:
-1. Register the thread with Thread Scheduler.
-2. Perform all other mandatory activities.
-3. After that invoke run() method.
+1.t.start() will create a separate thread of execution which will do the job.
+2.t.run() will be considered as just a normal call by main thread, a separate thread of execution wo't be created.
+3.Therad.start() method is responsible for starting my thread:
+a. Register the thread with Thread Scheduler.
+b. Perform all other mandatory activities.
+c. After that invoke run() method.
 So w/o executing Thread.start() method there is no chance of starting a new thread in java
 So,Thread.start() is the heart of multithreading
-overloading of run method is possible but thread.start() will call only no arg run() method.Other run() methods we have to explicitly call
+
+4.overloading of run method is possible but thread.start() will call only no arg run() method.Other run() methods we have to explicitly call
+
+5.If we are not overriding run method, Thrad.run() method will be executed which has empty implementation. Hence we won't get any o/p. It is highly recommended to override run. else dont go for multithreading
+
+6.Overriding of start method:if we override start(). the Thread.start() won't get executed, child class start method will be called as a normal method, so no new thread will get created.
+So run() method also won't get executed. So its not recommended to override start method. Otherwise dont go for multithreading
