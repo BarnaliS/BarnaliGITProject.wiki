@@ -63,4 +63,10 @@ Ways to define thread:
 Thread Scheduler: It is part of JVM. It schedules thread execution. ie. thread scheduler follows some algorithm to define the order of execution of threads. And this algorithm varies JVM to JVM. So its not possible to say thread execution order and exact output. But we can provide several possible o/u
 Diff b/w star() and run() method://impt:
 t.start() will create a separate thread of execution which will do the job.
-t.run() will be considered as just a normal call by main thread, a separate thread of execution wo't be created. 
+t.run() will be considered as just a normal call by main thread, a separate thread of execution wo't be created.
+Therad.start() method is responsible for starting my thread:
+1. Register the thread with Thread Scheduler.
+2. Perform all other mandatory activities.
+3. After that invoke run() method.
+So w/o executing Thread.start() method there is no chance of starting a new thread in java
+So,Thread.start() is the heart of multithreading
