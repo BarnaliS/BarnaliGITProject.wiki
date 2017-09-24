@@ -70,3 +70,4 @@ Therad.start() method is responsible for starting my thread:
 3. After that invoke run() method.
 So w/o executing Thread.start() method there is no chance of starting a new thread in java
 So,Thread.start() is the heart of multithreading
+overloading of run method is possible but thread.start() will call only no arg run() method
