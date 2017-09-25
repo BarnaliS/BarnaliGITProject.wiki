@@ -89,6 +89,9 @@ Note: Thread class itself implements Runnable interface
 Defining a Thread Runnable interface:
 
 its in java.lang package, it contains only run() method
+1. Although we implement Runnable, to start a new thread, we have to call Thread class only and pass the MyRunnable object as an argument to while creating Thread class object ie 
+MyRunnable r = MyRunnable();
+ Thread t   =new Thread(r);//r is called target Runnable
 
 	
 
