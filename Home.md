@@ -125,3 +125,5 @@ b. If 2 threads have same priority , we cannot tell exact execution order. It de
 public final int getPriority()
 public final void setPriority(int p)
 p=1 to 10, other than this range runtime exception:  java.lang.IllegalArgumentException
+default priority of main thread is =5
+priority for child threads are the priority inherited from parent thread
