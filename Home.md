@@ -76,4 +76,22 @@ So,Thread.start() is the heart of multithreading
 5.If we are not overriding run method, Thrad.run() method will be executed which has empty implementation. Hence we won't get any o/p. It is highly recommended to override run. else dont go for multithreading
 
 6.Overriding of start method:if we override start(). the Thread.start() won't get executed, child class start method will be called as a normal method, so no new thread will get created.
-So run() method also won't get executed. So its not recommended to override start method. Otherwise dont go for multithreading
+So run() method also won't get executed. So its not recommended to override start method. Otherwise dont go for multi threading
+7. Child thread responsible for executing run() method. Remaining code is executed by main thread.
+
+8.Life cycle of a thread:
+
+MyThread t = new MyThread() -->new/born then t.start() -->ready/runnable then thread scheduler allocates processor-->Running--------if run() completes-->Dead
+After starting a thread if we try to restart the same thread, we will get belwo excption:
+Exception in thread "main" java.lang.IllegalThreadStateException
+Note: Thread class itself implements Runnable interface
+
+Defining a Thread Runnable interface:
+
+its in java.lang package, it contains only run() method
+
+	
+
+
+
+
