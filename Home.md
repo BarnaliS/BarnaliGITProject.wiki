@@ -101,5 +101,27 @@ because after extending Thread class, we wont be able to extend any more class s
 but after implementing Runnable, we can extend other class
 Also there are performance issue with extending Thread class
 
+Thread constructors:
+Thread t2 = new Thread();
+Thread t1 = new Thread(r);
+Thread t2 = new Thread(String name);
+Thread t2 = new Thread(Runnable r,String name);
+Thread t2 = new Thread(ThreadGroup g ,String name);
+Thread t2 = new Thread(ThreadGroup g ,Runnable r);
+Thread t2 = new Thread(ThreadGroup g ,Runnable r,String name);
+Thread t2 = new Thread(ThreadGroup g ,Runnable r,String name, long stacksize);
+Every thread in java has a name. 
+Thread.currentThread
+public final String getname()
+public final String setname("name")
 
-
+Thread Priority:
+1 to 1o
+Thread.MAX_PRIORITY=10;
+Thread.MIN_PRIORITY=1;
+Thread.NORM_PRIORITY=5;
+a.Thread Scheduler will allot processor to the thread which is having higher priority.
+b. If 2 threads have same priority , we cannot tell exact execution order. It depends on Thread scheduler
+public final int getPriority()
+public final void setPriority(int p)
+p=1 to 10, other than this range runtime exception:  java.lang.IllegalArgumentException
