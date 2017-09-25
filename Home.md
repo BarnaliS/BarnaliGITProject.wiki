@@ -94,7 +94,12 @@ MyRunnable r = MyRunnable();
  Thread t   =new Thread(r);//r is called target Runnable
 
 	
+Which method of defining thread is better:
+Implementing Runnable is better than extending Thread class
 
+because after extending Thread class, we wont be able to extend any more class so we are losing inheritance benefit
+but after implementing Runnable, we can extend other class
+Also there are performance issue with extending Thread class
 
 
 
