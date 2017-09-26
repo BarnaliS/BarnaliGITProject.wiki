@@ -129,7 +129,9 @@ default priority of main thread is =5
 priority for child threads are the priority inherited from parent thread
 
 Important Methods:
-yield():yield method causes to pause current executing thread to give the chance for waiting threads of same priority.
+yield():yield method causes to pause current executing thread to give the chance for waiting threads of same priority(purpose).
 If there is no waiting thread or all waiting threads have lower priority,then same thread can continue its execution.
 If multiple threads are waiting with same priority, then which waiting thread will get the chance, we cannot expect, it depends on thread scheduler
-The thread which has yielded(left processor), when it will get the chance again, it depends on Thread scheduler and we cannot predict exactly
+The thread which has yielded(left processor), when it will get the chance again, it depends on Thread scheduler and we cannot predict exactly:
+public static native void yiled()
+Note:some platform(OS) does not provide support for yield method
