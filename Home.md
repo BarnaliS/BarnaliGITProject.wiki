@@ -127,3 +127,8 @@ public final void setPriority(int p)
 p=1 to 10, other than this range runtime exception:  java.lang.IllegalArgumentException
 default priority of main thread is =5
 priority for child threads are the priority inherited from parent thread
+
+Important Methods:
+yield():yield method causes to pause current executing thread to give the chance for waiting threads of same priority.
+If there is no waiting thread or all waiting threads have lower priority,then same thread can continue its execution.
+If multiple thraeds are waiting with same priority, then which waiting thread wll get the chance, we cannot expect, it depends on thread scheduler
