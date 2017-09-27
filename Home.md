@@ -149,4 +149,13 @@ join throws InterruptedException which is checked exception, so use try/catch or
 
 1. waiting of child thread until main thread completes:
 2. if main thread calls join() on child thread and child thread calls join() on main, then both will wait for each other and it will be like deadlock
-3.
+3.if a thread call join() on itself then program will stuck and its like deadlock
+
+sleep():
+1. If a thread dont want to perform any operation for a particular amount of time, then we should go for sleep()
+signature: public static native void sleep(long ms)
+
+Interruption:
+1. How a thread can interrupt another thread: A thread can interrupt a sleeping thread or waiting thread by using interrupt() method of Thread class
+public void interrupt
+2. If the target thread is not in sleeping state, then there is no impact of interrupt() immediately until target thread enters into sleeping or waiting state. Once the target thread enters into sleeping or waiting state, interrupt() will target the thread.  If the target thread never enters into sleeping state, then interrupt call will be wasted
