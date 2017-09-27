@@ -146,3 +146,7 @@ public final void join();
 public final void join(long ms);
 public final void join(long ms, int ns);
 join throws InterruptedException which is checked exception, so use try/catch or throws block
+
+1. waiting of child thread until main thread completes:
+2. if main thread calls join() on child thread and child thread calls join() on main, then both will wait for each other and it will be like deadlock
+3.
