@@ -135,3 +135,14 @@ If multiple threads are waiting with same priority, then which waiting thread wi
 The thread which has yielded(left processor), when it will get the chance again, it depends on Thread scheduler and we cannot predict exactly:
 public static native void yiled()
 Note:some platform(OS) does not provide support for yield method
+
+join() method: join method is called by a thread(t1) on another thread(t2) if it wants to wait for another thread to complete its job.
+t1 calls join() on t2 as:
+t2.join();
+t1 enters into waiting state immediately untill t2 completes. Once t2 compltes, t1 can continue its execution
+
+3 overloaded join methods are three:
+public final void join();
+public final void join(long ms);
+public final void join(long ms, int ns);
+join throws InterruptedException which is checked exception, so use try/catch or throws block
