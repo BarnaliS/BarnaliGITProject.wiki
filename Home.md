@@ -159,3 +159,11 @@ Interruption:
 1. How a thread can interrupt another thread: A thread can interrupt a sleeping thread or waiting thread by using interrupt() method of Thread class
 public void interrupt
 2. If the target thread is not in sleeping state, then there is no impact of interrupt() immediately until target thread enters into sleeping or waiting state. Once the target thread enters into sleeping or waiting state, interrupt() will target the thread.  If the target thread never enters into sleeping state, then interrupt call will be wasted
+
+Synchronized:
+applicable only on method or block. Synchronized methods or blocks can be executed by only one thread at a time and data inconsistency problem will not be created
+disadvantage: it increases waiting time of threads and creates performance problem. So if there is no specific requirement, then synchronized keyword should not be used
+
+how it works: every object in java has a unique lock. For synchronization only lock will come to picture.Synchronization works on the basis of lock. if synchronized is applied, then if first thread wants to execute on a object, then it have to acquire the lock. and any other thread wanting to execute on that object has to wait to acquire the lock. Once first thread completes its execution , it releases the lock and waiting thread can axquire now the lock and perform operation on it. Acquiring nad releasing lock is internally taken care by JVM, programmer does not have to worry about it
+
+important note: lock is based on object, not on method or block
