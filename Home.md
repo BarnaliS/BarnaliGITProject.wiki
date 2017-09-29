@@ -164,6 +164,24 @@ Synchronized:
 applicable only on method or block. Synchronized methods or blocks can be executed by only one thread at a time and data inconsistency problem will not be created
 disadvantage: it increases waiting time of threads and creates performance problem. So if there is no specific requirement, then synchronized keyword should not be used
 
-how it works: every object in java has a unique lock. For synchronization only lock will come to picture.Synchronization works on the basis of lock. if synchronized is applied, then if first thread wants to execute on a object, then it have to acquire the lock. and any other thread wanting to execute on that object has to wait to acquire the lock. Once first thread completes its execution , it releases the lock and waiting thread can axquire now the lock and perform operation on it. Acquiring nad releasing lock is internally taken care by JVM, programmer does not have to worry about it
+how it works: every object in java has a unique lock. For synchronization only lock will come to picture.Synchronization works on the basis of lock. if synchronized is applied, then if first thread wants to execute on a object, then it have to acquire the lock. and any other thread wanting to execute on that object has to wait to acquire the lock. Once first thread completes its execution , it releases the lock and waiting thread can acquire now the lock and perform operation on it. Acquiring and releasing lock is internally taken care by JVM, programmer does not have to worry about it
 
-important note: lock is based on object, not on method or block
+important note: lock is based on object, not on method or block. So no synchronized method or block(whatever number of methods or blocks it may be) on one object cannot be executed by second thread at the same time 
+case study: 
+1.
+                Display  d1 = new Display();
+		Display  d2 = new Display();
+		MyThread t1 = new MyThread(d1, "Barnali");
+		MyThread t2 = new MyThread(d2, "Mukund");
+ If multiple threads work on same java object, then synchronization is required
+
+ If multiple threads work on different java object, then synchronization is not required
+
+2. If a thread wants to execute a 'static synchronized' method then it has to acquire class level lock,
+so another thread has to wait to acquire the class level lock to execute the method even though it is called on different object.
+class level lock: every class in java has this unique lock.
+
+3. When a thread is executing static synchronized method, the remaining threads are not allowed to execute any static synchronized method of that class simultaneously. But remaining threads are allowed to execute:
+1. normal static method
+2. synchronized instance method
+3. normal instance method
