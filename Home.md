@@ -185,3 +185,45 @@ class level lock: every class in java has this unique lock.
 1. normal static method
 2. synchronized instance method
 3. normal instance method
+
+block level synchronization:
+if a thread can get lock of current object or a particular object, then only it is allowed to execute that part of code
+
+Race condition: If multiple threads operates simultaneously on same code, then there ma be data inconsistency. This is called Race condition. This problem can be overcome by using synchronized keyword
+
+Inter-Thread communication: Two threads can communicate using wait(), notify() and notifyAll().
+The thread which is expecting updation is responsible to callwait(). after that threa will enter into waiting state
+The tread which is responsible to perform updation, after performing update, it is responsible to call notify() method, then waiting thread will get that notification and continue its execution with those updated items.
+
+impt. note: 
+1. wait(), notify() and notifyAll() are present in Object class because : they can be called on any java object
+             start(), join(),sleep() etc,can be called only on thread objects, so they are present only on Thread class.
+
+2. If a thread need to call wait(),notify() and notifyAll() method on any java object , then it has to be owner of that object. To be owner of an object, a thread has to obtain the lock on that object. So, to obtain the lock object, the code must be inside synchronized code, otherwise it will throw IllegalMonitorException runtime exceotion
+
+3. If a thread calls wait() on any object, then immediately releases the lock of that particular object and enters into waiting state
+
+4. If a thread calls these notify() on any object, then it releases lock of that object, but may not immediately.
+Except wait(), notify() and notifyAll(), there is  no other method where thread releases the lock.
+
+5. wait() throws inerruptedException
+and overloaded 3 methods:
+wait()
+wait(long ms)
+wait(long ms, int ns)
+Thread.sleep(0,1):sleep method is not recommended for waiting as we dnt know exct time of execution by other thread
+tc.join():join is also not recommended for update operation, as after updation, the thread will take more time to execute other lines and the other thread waiting on it has to wait unnecessarily which will degrade performance 
+		
+6. without synchronized keyword these 3 methods will throw java.lang.IllegalMonitorStateException
+
+7.Producer-consumer problem: Producer thread is responsible to produce items to the queue and consumer thread is responsible to consume items from the queue. if Q is empty, then consumer thread will call wait method and enter into waiting list. After producing items to the Q, producer thread is responsible to call notify() , and then waiting consumer thread will get notification an continue its execution with updated items
+
+8. We can use notify() to give notification for only 1 waiting thread. if multiple threads are waiting, then only 1 thread will be notified and remaining threads have to wait for further notification. Which thread will be notified we cannot tell. It depends on JVM.
+9. we can use notifyAll() to give notification to all waiting threads of a particular object. Even though multiple threads are notified but execution will be performed one by one thread. Because only one lock is available. 
+
+10. On which object we are calling wait(),thread require the lock of that particular object. eg: if we are calling wait() on s1 object, then we have to get lock of s1 obeject , but not on s2 object.
+
+Deadlock:
+synchronized keyword is the only reason for deadlock.
+		
+
