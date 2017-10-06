@@ -227,3 +227,30 @@ Deadlock:
 synchronized keyword is the only reason for deadlock.
 		
 
+Daemon Thread:
+
+Threads which are executing in background is called daemon thread.
+ex: 1. garbage collector
+2. signal dispatcher
+3. attach listener
+a.Daemon thread provides support to non daemon(main) threads. eg: if main thread runs with low memory, then jvm runs gc to destroy useless objects so that number of bytes of free memory will be improved. With this free memory,  main thread can continue its execution. 
+b.Daemon threads have low priority. But based on requirement, daemon threads can run with high priority also.
+eg: gc runs with 1, but when there is low memroy, jvm increases its priority to 10.
+public boolean isDaemon()//to check daemon nature of a thread
+public void setDaemon(boolean true/false)//to set true/false for a thread
+
+c. we can change daemon nature of a thread before starting them, once we start, them and if we try to change it then we will get exceotion: IllegalThreadStateException
+d. By default main thread is always non-daemon
+and for all other threads, daemon nature will be inherited from parent to child, ie. if parentbthread is daemon, then automatically child thread is also daemon.
+
+e. main thread can never be changed to daemon thread because main thread is created by jvm.
+All other threads; daemon nature can be changed
+
+f. last daemon thread terminates automatically all other daemon threads irrespective of thier position
+
+Thread is based on 2 concepts:
+1. green thread model
+2. Native os model
+
+1. green thread: w/o taking underlying OS support, jvm completely managed green thread, very few OS like solaris supports green thread model and it is depricated
+2. Native os model: jvm manages thiese thread with help of underlying OS
