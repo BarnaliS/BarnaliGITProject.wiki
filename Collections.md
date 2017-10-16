@@ -57,3 +57,22 @@ Collection(i): If we want to represent a group of individual objects as a single
 Note: There is concrete class which directly implements Collection Interface
 
 List(I):Child interface of Collection. It is used when we want to represent a group of individual objects as a single entity, where duplicates are allowed and insertion order must be preserved. We can preserve insertion order via index and duplicate objects can be differentiated using index. hence index very important role in List.
+
+Underlying datastructure of ArrayList:
+1. Re-sizable or grow-able array
+2. Duplicates are allowed
+3. insertion order is preserved
+4. heterogeneous objects are allowed(Except TreeSet and Threemap heterogeneous objects are allowed)
+5. null insertion is possible
+constructors:
+1. ArrayList l = new ArrayList();
+Creates an empty arraylist object with default initia capacity 10.
+Once arraylist reaches its max capacity then a new arraylist object will be created with 
+   **new capacity  = (currentcapacity*3/2) +1**
+
+2. ArrayList l = new ArraLlist(int initial capacity)
+creates an empty arraylist object specified initial capacity
+
+3. ArrayList l= new raayList(Collection c)
+creates an equivalant arraylist object for the given collection.
+ 
