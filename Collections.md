@@ -74,5 +74,52 @@ Once arraylist reaches its max capacity then a new arraylist object will be crea
 creates an empty arraylist object specified initial capacity
 
 3. ArrayList l= new raayList(Collection c)
-creates an equivalant arraylist object for the given collection.
- 
+creates an equivalent arraylist object for the given collection.
+
+We can use collections to hold and transfer objects from one location to another location(container). To proivde support for this requirement, every collection class by default implements serilizable and clonable ineterfaces.
+
+ArrayList and Vector classes implements RandomAccess interface so that any random element we can access with the same speed so that we can access any random element with same speed.
+
+RandomAccess: This interface present in java.util package and it does not contain any methods. It is a marker interface where required ability will be provided automatically by JVM.
+
+ArrayList is best choice for frequent operation like retrieval operation(because ArrayList implements randocmAccess interface) 
+
+ArrayList is worst choice for operations like adding and removal of objects in the middle
+
+Diffrences b/w ArrayList n Vector:
+
+How to get synchronized version of ArrayList object:
+ArrayList is non-synchronized. But we can get synchronized version of ArrayList object by using synchronizedList() of Collections class.
+
+public static list synchronizedList(List l)
+ ArrayList<String> l = new ArrayList<String>();
+ List l2= Collections.synchronizedList(l);//l is non-synchronized and l2 is synchronized
+Slly. we can synchronized versions of set and map objects by using:
+
+public static set synchronizedSet(Set s)
+public static set synchronizedMap(Map m)
+
+LinkedList:
+
+1. Underlying data structure is:
+doubly linkedlist, insertion order is preserved, 
+duplicate objects are allowed
+heterogeneous objects are allowed
+null insertion is possible
+Linkedlist implemets
+Serilizable and Clonable interfaces but not RandomAceess interface
+LinkedList is best when frequent operation like insertion or deletion in the middle is required
+LinkedList is worst choice for frequent operations like retrieval operation
+Constructors:
+LinkedList l1 = new LinkedList<String>();
+creates an empty inkedlist
+LinkedList l1 = new LinkedList();
+creates an equivalent linkedlist object for the given collection
+LinkedList specific methods:
+LinkedList is used to develop stacks and queues. to provide support for this requirement , linkedList class defines the methods:
+void addFirst()
+void addLast()
+Object getFirst()
+Object getLast()
+Object removeFirst()
+Object removeLast)
