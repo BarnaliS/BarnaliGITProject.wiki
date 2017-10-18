@@ -103,23 +103,42 @@ LinkedList:
 
 1. Underlying data structure is:
 doubly linkedlist, insertion order is preserved, 
+
 duplicate objects are allowed
+
 heterogeneous objects are allowed
+
 null insertion is possible
+
 Linkedlist implemets
+
 Serilizable and Clonable interfaces but not RandomAceess interface
+
 LinkedList is best when frequent operation like insertion or deletion in the middle is required
+
 LinkedList is worst choice for frequent operations like retrieval operation
+
 Constructors:
 LinkedList l1 = new LinkedList<String>();
+
 creates an empty inkedlist
+
 LinkedList l1 = new LinkedList();
+
 creates an equivalent linkedlist object for the given collection
+
 LinkedList specific methods:
+
 LinkedList is used to develop stacks and queues. to provide support for this requirement , linkedList class defines the methods:
+
 void addFirst()
+
 void addLast()
+
 Object getFirst()
+
 Object getLast()
+
 Object removeFirst()
+
 Object removeLast)
