@@ -142,3 +142,28 @@ Object getLast()
 Object removeFirst()
 
 Object removeLast)
+
+diffs b/w arraylist n linkedlist:
+
+In arrayist elements will be stored in consecutive memory locations, hence retrieval operation will be easy
+
+In LinkedList , elements will not be stored in consecutive memory locations. Hence retrieval operation is not easy
+
+Vector:
+
+underlying data structure:
+1. resizable
+
+2. duplicates are allowed
+
+3. heterogeneous elements are allowed
+
+4. Null is allowed
+
+5. Insertion order is preserved
+
+6. Methoda re synchronized
+
+7. Thread safe
+
+8. Implements serializable, Clonable and RandomAccess
