@@ -167,3 +167,44 @@ underlying data structure:
 7. Thread safe
 
 8. Implements serializable, Clonable and RandomAccess
+
+Vector:
+
+Vector v = new Vector();
+
+1.creates an empty vector object with default initial capacity 10.  Once vector reaches its max caapcity, then a new vector object will be created with new capacity
+               = currentCapacity*2
+
+and the old vector elements will be copied to the new vector element by element.
+
+2. Vector v = new Vector(int initialCapacity);
+creates an empty vector object with specified initial capacity
+
+3. Vector v = new Vector(int initialCapacity, int incrementalCapacity);
+creates an empty vector object with specified initial capacity and specified incremental Capacity
+
+4. Vector v = new Vector(Collection c);
+
+creates an equivalent vector object for the given collection. This consturctor meant for interconversation b/w collection objects
+
+5. Vector specific methods:
+to add:
+add(Object o)--for collection
+add(int index, Object o) --for List;
+1.addElement(Object o)---for vector;
+
+to remove:
+remove(Object o)--C
+ removeElementAt(Object o)--V
+ remove(int index)--L
+ clear()---C
+ removeAllElements()--V
+
+to retrieve element:
+ Object get(int index)--L
+ Object elementAt()--V
+ Object firstElement()--V
+ Object lastElement()--V
+
+
+
