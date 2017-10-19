@@ -194,17 +194,30 @@ add(int index, Object o) --for List;
 1.addElement(Object o)---for vector;
 
 to remove:
+ 
 remove(Object o)--C
+
  removeElementAt(Object o)--V
+
  remove(int index)--L
+
  clear()---C
+
  removeAllElements()--V
 
 to retrieve element:
+
  Object get(int index)--L
+
  Object elementAt()--V
+
  Object firstElement()--V
+
  Object lastElement()--V
 
+int size()
 
+int capacity()
+
+Enumeration elements()
 
