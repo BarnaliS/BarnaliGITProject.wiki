@@ -217,7 +217,12 @@ to retrieve element:
 
 int size()
 
-int capacity()
+int capacity()= currentCapacity*2
 
 Enumeration elements()
+
+Stack:
+1. It is child class of Vector. Specially designed class for LIFO order.  
+Stack s= new Stack();  
+methods:  
 
