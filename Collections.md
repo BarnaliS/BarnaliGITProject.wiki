@@ -226,3 +226,9 @@ Stack:
 Stack s= new Stack();  
 methods:  
 
+push(): add element
+pop(): remove element
+search() returns  offset(position of the object from top) if the element is available, else returns -1
+empty()
+peek(): returns object without removing object from stack
+
