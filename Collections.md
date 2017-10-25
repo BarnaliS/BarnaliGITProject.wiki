@@ -232,3 +232,8 @@ search() returns  offset(position of the object from top) if the element is avai
 empty()
 peek(): returns object without removing object from stack
 
+3 Cursors of java:
+to get objects one by one from collection, we use:  
+Enumeration: Available only for legacy classes 
+Iterator  
+ListIterator  
