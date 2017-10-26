@@ -234,6 +234,38 @@ peek(): returns object without removing object from stack
 
 3 Cursors of java:
 to get objects one by one from collection, we use:  
-Enumeration: Available only for legacy classes 
-Iterator  
-ListIterator  
+Enumeration: Available only for legacy classes and not universal cursor, only read , no remove option  
+Iterator : for any collection, read and remove operation can be performed
+Collection Interface has iterator()  method    
+   public Iterator iterator()  
+Iterator methods:  
+ public object  hasNext() 
+ public void remove()    
+ public object next()  
+
+Enumeration and Iterator both can be used only for forward direction, not backward  
+Cannot add/replace new element  
+ 
+ListIterator child interface of Iterator, only for List objects: 
+bidirectional itr  
+add/replace elements  
+ public ListIterator listIterator()
+methods present:
+for forward operation:    
+public boolean hasNext()  
+public object next()  
+public int nextIndex()  
+
+for backward operation  
+
+public boolean hasPrevious()  
+public object previous()   
+public int previousIndex()  
+extra operations:   
+public void remove()  
+public void add(object o)  
+public void set(object o)  
+
+
+
+          
