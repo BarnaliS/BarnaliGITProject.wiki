@@ -267,5 +267,20 @@ public void add(object o)
 public void set(object o)  
 
 
+Set: Child interface of collection  
+If we want to represent a group individual objects as a single entity where duplicates are not allowed and insertion order is not preserved, then set is used  
 
-          
+HashSet: First implementation class of set:  
+Underlying ds:  
+1. Depending on Hash table  
+2. Duplicates are not allowed  
+3.every object has Hash code, so object is inserted using Hash code  
+4. Null allowed for once  
+5. Heterogenious objects are allowed(except Treeset and Treemap, all collections allow this)  
+6. Implements Serilizable, Clonable, RandomAcees  
+7. Hashing related search operation is best suited 
+
+**** If we try to add duplicate object in hashSet, we wont get any compile or runtime error. add() will return just false  
+HashSet s = new hashSet();  
+sop(s.add("A"))-will return true  
+sop(s.add("A"))--will return false  
