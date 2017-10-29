@@ -284,3 +284,14 @@ Underlying ds:
 HashSet s = new hashSet();  
 sop(s.add("A"))-will return true  
 sop(s.add("A"))--will return false  
+
+Constructors: 
+1. HashSet s = new hashSet();  
+
+creates an empty hasshet object with default initial capacity = 16  
+and default field ratio = 0.75  
+2. HashSet s = new hashSet(int initialCapacity);
+
+3. HashSet s = new hashSet(int initialCapacity,float fieldRatio);  
+4.  HashSet s = new hashSet(Collection C); this creates an equivalent hash set for the given collection 
+
