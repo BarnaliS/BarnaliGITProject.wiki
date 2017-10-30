@@ -292,6 +292,17 @@ creates an empty hasshet object with default initial capacity = 16
 and default field ratio = 0.75  
 2. HashSet s = new hashSet(int initialCapacity);
 
-3. HashSet s = new hashSet(int initialCapacity,float fieldRatio);  
+3. HashSet s = new hashSet(int initialCapacity,float fieldRatio);    
 4.  HashSet s = new hashSet(Collection C); this creates an equivalent hash set for the given collection 
 
+field ratio or load factor: after filling how much ratio, a new hashset object will be created. eg: 0.75 field ratio means after filling 75% ratio, a new hash set object will be created.
+
+LinkedHashset: Child class of hashset  
+everything is same with Hashset(including constructors and methods). But it preserves insertion order. Underlying ds is:
+hashtable + LinkedList
+
+****LinkedHashSet is used mainly to develop cache based applications where duplicates are not alllowed and insertion order is preserved ****
+
+SortedSet: Child interface of Set  
+
+if we want to represent a group of objects as an individual object where duplicates are not allowed and inserted objects are preserved in some sorting order, then we go for SortedSet
