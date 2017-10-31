@@ -298,8 +298,8 @@ and default field ratio = 0.75
 field ratio or load factor: after filling how much ratio, a new hashset object will be created. eg: 0.75 field ratio means after filling 75% ratio, a new hash set object will be created.
 
 LinkedHashset: Child class of hashset  
-everything is same with Hashset(including constructors and methods). But it preserves insertion order. Underlying ds is:
-hashtable + LinkedList
+everything is same with Hashset(including constructors and methods). But it preserves insertion order. Underlying ds is:  
+  hashtable + LinkedList
 
 ****LinkedHashSet is used mainly to develop cache based applications where duplicates are not alllowed and insertion order is preserved ****
 
