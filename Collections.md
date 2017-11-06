@@ -306,3 +306,13 @@ everything is same with Hashset(including constructors and methods). But it pres
 SortedSet: Child interface of Set  
 
 if we want to represent a group of objects as an individual object where duplicates are not allowed and inserted objects are preserved in some sorting order, then we go for SortedSet
+methods:
+1.first()
+2.last()
+3.headSet(value): sortedSet having elements <value
+4. tailSet(value): sortedSet having elements>=value
+5.subSet(value1,value2): sortedSet having elements excluding value1,value2  
+to know underlying sorting: 
+comparator(): returns comparator object  -for default sorting order it returns null   
+default sorting for number-ascending  
+same for string-alphabetical order  
