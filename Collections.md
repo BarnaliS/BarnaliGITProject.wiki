@@ -316,3 +316,30 @@ to know underlying sorting:
 comparator(): returns comparator object  -for default sorting order it returns null   
 default sorting for number-ascending  
 same for string-alphabetical order  
+
+TreeSet: Implementation class for SortedSet 
+underlying ds is : 
+1. balanced tree
+2. duplicates are not allowed  
+3. Insertion order is not preserved  
+4.Heterogeneous objects are not allowed  
+5. Null for once is allowed  
+
+It implements Serializable and Clonable but not RandomAccess  
+
+All objects are inserted based on default natural or customized sorting order  
+constructors:
+TreeSet t = new TreeSet()  
+creates empty treeSet where all object will be inserted according to default sorting order  
+
+TreeSet t = new TreeSet(Comparator c)  
+creates empty treeSet where all object will be inserted according to customized sorting order  specified by Comparator object
+
+TreeSet t = new TreeSet(Collection c)   
+TreeSet t = new TreeSet(SortedSet s)  
+
+
+
+
+
+
