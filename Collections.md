@@ -336,7 +336,16 @@ TreeSet t = new TreeSet(Comparator c)
 creates empty treeSet where all object will be inserted according to customized sorting order  specified by Comparator object
 
 TreeSet t = new TreeSet(Collection c)   
-TreeSet t = new TreeSet(SortedSet s)  
+TreeSet t = new TreeSet(SortedSet s)   
+
+Comparable: for default natural sorting order  
+Comparator: for customized sorting   
+methods of comparator:  
+compare(obj1,obj2)
+equals(obj1,obj2)  
+
+we need to implement only compare as equals already implemented by Object class
+
 
 
 
