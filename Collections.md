@@ -338,13 +338,18 @@ creates empty treeSet where all object will be inserted according to customized 
 TreeSet t = new TreeSet(Collection c)   
 TreeSet t = new TreeSet(SortedSet s)   
 
-Comparable: for default natural sorting order  
-Comparator: for customized sorting   
+Comparable: for default natural sorting order   present java.lang package  it contains compareTo() method 
+for  default natural sorting order, objects must be homogeneous and comparable  
+string and all wrapper classes implements comparable interface and are comparable but stringbuffer objects are not   
+obj1.compareTo(obj2)
+obj1= object being inserted  
+obj2=object already inserted  
+Comparator: for customized sorting, for non comparable and heterogeneous objects also   
 methods of comparator:  
 compare(obj1,obj2)
 equals(obj1,obj2)  
 
-we need to implement only compare as equals already implemented by Object class
+we need to implement only compare as equals already implemented by Object class 
 
 
 
